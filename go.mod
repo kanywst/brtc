@@ -2,7 +2,7 @@ module github.com/kanywst/brtc/v2
 
 go 1.25.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/charmbracelet/lipgloss v1.1.1
