@@ -1,5 +1,8 @@
 # brtc
 
+> [!NOTE]
+> brtc is archived and no longer maintained (2026-12-27). v2.4.4 is the last release. The hash rates and GPU prices were last reviewed on 2026-07-19 and will only get older, so treat the USD figures as a snapshot from that date. `uses: kanywst/brtc@v2` and `go install` keep working. The Homebrew cask is deprecated but still installs.
+
 **Stop guessing password strength. Calculate the actual bill.**
 
 [![Build Status](https://github.com/kanywst/brtc/workflows/CI%20pipeline/badge.svg)](https://github.com/kanywst/brtc/actions)

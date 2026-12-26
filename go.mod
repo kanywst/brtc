@@ -1,3 +1,4 @@
+// Deprecated: brtc is archived and no longer maintained.
 module github.com/kanywst/brtc/v2
 
 go 1.25.0
